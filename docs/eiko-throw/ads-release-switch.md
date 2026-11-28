@@ -10,3 +10,6 @@
 App Store Connect のアプリID: 6840194685
 
 切り替え手順：上記2か所を本番の値に書き換え、mainへ反映してから testflight ワークフローを実行する。
+
+## 切り替え済み（2026-11-28）
+審査提出用のビルドで、本番IDに切り替えた（index.html の unitIdIOS、Info.plist の GADApplicationIdentifier）。
